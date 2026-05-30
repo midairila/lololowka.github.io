@@ -1,0 +1,218 @@
+img {
+    width: 100%;
+}
+
+body {
+    background-image: url(lo.png);
+    margin: 0;
+}
+
+h1 {
+    color: white;
+    background-color: rgba(36, 53, 47, 0.61);
+    padding: 20px;
+    font-family: "Noto Serif NP Hmong", serif;
+
+}
+
+.header {
+    background: url(Zastswka.png), black;
+    height: 500px;
+    background-position: 100% 0%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rad {
+    border-radius: 100%;
+}
+
+.end {
+    display: flex;
+}
+
+hr {
+    border: 5px dotted rgb(255, 255, 255);
+}
+
+p,
+h2,
+h3 {
+    color: white;
+    padding-top: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: orange;
+}
+
+ul {
+    list-style-type: square;
+    color: white;
+}
+
+.bbb {
+    border: 4px groove rgb(255, 255, 255);
+}
+
+.b {
+    color: #0158ca;
+    margin-top: 25px;
+}
+
+.p {
+    margin-top: 20px;
+    color: #b101a8;
+}
+
+.s {
+    background-color: rgba(240, 248, 255, 0.534);
+    color: black;
+    list-style-type: none;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 10px;
+    padding-bottom: 5px;
+    margin-top: 10px;
+}
+
+.xxx {
+    color: black;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Press Start 2P', monospace;
+    font-weight: normal;
+    text-transform: uppercase;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    /* Эффект пиксельной тени: смещение вправо и вниз без размытия */
+    text-shadow: 4px 4px 0px #3f3f3f;
+}
+
+/* Главный заголовок (эффект золотого текста) */
+h1 {
+    font-size: 32px;
+    color: #FFAA00;
+    text-shadow: 4px 4px 0px #2A2A00;
+}
+
+/* Заголовок второго уровня (эффект алмаза) */
+h2 {
+    font-size: 24px;
+    color: #55FFFF;
+    text-shadow: 3px 3px 0px #002A2A;
+}
+
+/* Заголовок третьего уровня (редстоун / кирпич) */
+h3 {
+    font-size: 20px;
+    border-bottom: 3px solid #FF5555;
+    color: #FF5555;
+    text-shadow: 3px 3px 0px #2A0000;
+}
+
+/* Четвертый уровень (изумрудный стиль) */
+h4 {
+    font-size: 16px;
+    color: #55FF55;
+    text-shadow: 2px 2px 0px #002A00;
+}
+
+/* Пятый уровень (классический белый текст интерфейса) */
+h5 {
+    font-size: 14px;
+    color: #FFFFFF;
+    text-shadow: 2px 2px 0px #1A1A1A;
+}
+
+/* Шестой уровень (серый второстепенный текст) */
+h6 {
+    font-size: 12px;
+    color: #AAAAAA;
+    text-shadow: 2px 2px 0px #2A2A2A;
+}
+
+/* Эффект при наведении (текст "загорается" как кнопка в меню) */
+h1:hover,
+h2:hover,
+h3:hover {
+    color: #FFFF55;
+    /* Желтый цвет подсветки */
+    cursor: pointer;
+}
+
+.my-bg {
+    background-color: #0e0d0dde;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+
+}
+
+p {
+    color: #FFFFFF;
+}
+
+.k {
+    background-color: rgba(0, 0, 0, 0.733);
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.y {
+    color: rgb(218, 176, 42);
+}
+
+.podval {
+    background-color: #00074b;
+    padding: 25px;
+}
+
+.podval p {
+    margin-bottom: 0;
+    margin-top: 0;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+.top-link {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    color: #FFFFFF;
+    font-size: 2em;
+    animation: top 1s infinite alternate;
+    transition: 0.3s;
+}
+
+.top-link:hover {
+    animation-play-state: paused;
+    font-size: 2.5em;
+}
+
+
+@keyframes top {
+    0% {
+        bottom: 10px;
+
+    }
+
+    100% {
+        bottom: 20px;
+
+    }
+}
